@@ -1,1 +1,2019 @@
-<h1> hello bmc 2 sem ... welcome from DMP </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A_Khanal Jewellery - Elegant jewellery, custom designs, gold collections and beautiful accessories in Nepal.">
+<meta name="keywords" content="A_Khanal Jewellery, Gold Jewellery, Custom Jewellery, Rings, Necklace, Earrings Nepal">
+<meta name="author" content="A_Khanal Jewellery">
+
+<title>A_Khanal Jewellery | Luxury & Custom Jewellery</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+
+/* ==========================================
+   01. GLOBAL SETTINGS
+========================================== */
+
+:root {
+    --gold: #c5a059;
+    --dark-gold: #98743b;
+    --cream: #fffaf0;
+    --black: #171512;
+    --white: #ffffff;
+    --light: #f8f3e9;
+    --gray: #777;
+    --border: #e8dcc5;
+    --shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    padding: 90px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    color: var(--gold);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.section-title h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+.section-title p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* ==========================================
+   02. TOP BAR
+========================================== */
+
+.top-bar {
+    background: var(--black);
+    color: var(--white);
+    padding: 10px 8%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.top-bar i {
+    color: var(--gold);
+    margin-right: 6px;
+}
+
+/* ==========================================
+   03. NAVIGATION
+========================================== */
+
+header {
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.navbar {
+    min-height: 90px;
+    padding: 12px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--dark-gold);
+    letter-spacing: 1px;
+}
+
+.logo small {
+    display: block;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 9px;
+    letter-spacing: 5px;
+    color: var(--black);
+}
+
+.logo-icon {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-actions i {
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-actions i:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   04. BUTTONS
+========================================== */
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--gold);
+    color: var(--white);
+    border: 1px solid var(--gold);
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--dark-gold);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark-gold);
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    color: var(--white);
+}
+
+/* ==========================================
+   05. HERO SECTION
+========================================== */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+    linear-gradient(90deg, rgba(20,15,10,0.83), rgba(20,15,10,0.2)),
+    url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content span {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+    color: #eee;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* ==========================================
+   06. FEATURES
+========================================== */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    padding: 55px 8%;
+    background: var(--light);
+}
+
+.feature {
+    text-align: center;
+}
+
+.feature i {
+    font-size: 28px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.feature h3 {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.feature p {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* ==========================================
+   07. CATEGORY SECTION
+========================================== */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.category-card {
+    position: relative;
+    height: 340px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.category-card:hover img {
+    transform: scale(1.08);
+}
+
+.category-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(transparent,rgba(0,0,0,0.8));
+}
+
+.category-overlay h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+}
+
+/* ==========================================
+   08. PRODUCTS
+========================================== */
+
+.products-section {
+    background: var(--light);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: var(--white);
+    position: relative;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.product-image {
+    height: 270px;
+    position: relative;
+    overflow: hidden;
+    background: #f1e9dc;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--gold);
+    color: white;
+    font-size: 9px;
+    padding: 6px 12px;
+}
+
+.product-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.product-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    color: var(--gray);
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    color: var(--dark-gold);
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.product-info button {
+    width: 100%;
+}
+
+/* ==========================================
+   09. CUSTOM JEWELLERY
+========================================== */
+
+.custom-section {
+    background:
+    linear-gradient(rgba(20,15,10,0.78),rgba(20,15,10,0.78)),
+    url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1600&q=85');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.custom-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.custom-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.custom-content p {
+    color: #eee;
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ==========================================
+   10. GOLD CARAT SECTION
+========================================== */
+
+.carat-section {
+    background: var(--cream);
+}
+
+.carat-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.carat-card {
+    padding: 35px 20px;
+    text-align: center;
+    background: white;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.carat-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.carat-card i {
+    font-size: 35px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.carat-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.carat-card p {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+/* ==========================================
+   11. JEWELLERY TABLE AND RACK
+========================================== */
+
+.display-section {
+    background: white;
+}
+
+.display-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.display-image {
+    height: 450px;
+    overflow: hidden;
+}
+
+.display-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.display-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.display-content p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.display-list {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.display-list li {
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.display-list i {
+    color: var(--gold);
+    margin-right: 10px;
+}
+
+/* ==========================================
+   12. PRODUCT FILTER
+========================================== */
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    border: 1px solid var(--gold);
+    background: transparent;
+    color: var(--dark-gold);
+    font-size: 11px;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--gold);
+    color: white;
+}
+
+/* ==========================================
+   13. REVIEWS
+========================================== */
+
+.reviews-section {
+    background: var(--light);
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.review-card {
+    padding: 35px;
+    background: white;
+    text-align: center;
+}
+
+.review-card .stars {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.review-card h4 {
+    margin-top: 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+}
+
+/* ==========================================
+   14. CONTACT
+========================================== */
+
+.contact-section {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 25px;
+    line-height: 2;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.contact-item i {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    background: var(--light);
+}
+
+.contact-item p {
+    margin: 0;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border);
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    background: var(--cream);
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+/* ==========================================
+   15. FOOTER
+========================================== */
+
+footer {
+    background: var(--black);
+    color: white;
+    padding: 65px 8% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.footer-brand h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.footer-grid h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.footer-grid p {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-grid ul {
+    list-style: none;
+}
+
+.footer-grid li {
+    margin-bottom: 12px;
+    color: #aaa;
+    font-size: 12px;
+}
+
+.footer-grid a:hover {
+    color: var(--gold);
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    border-radius: 50%;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    text-align: center;
+    color: #aaa;
+    font-size: 11px;
+}
+
+/* ==========================================
+   16. WHATSAPP FLOATING BUTTON
+========================================== */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    z-index: 2000;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* ==========================================
+   17. BACK TO TOP
+========================================== */
+
+.back-to-top {
+    position: fixed;
+    bottom: 95px;
+    right: 30px;
+    width: 40px;
+    height: 40px;
+    background: var(--gold);
+    color: white;
+    border: none;
+    display: none;
+    z-index: 1500;
+}
+
+/* ==========================================
+   18. SEARCH MODAL
+========================================== */
+
+.search-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 3000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.search-box {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-bottom: 2px solid var(--gold);
+    outline: none;
+    font-size: 18px;
+}
+
+.close-search {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   19. CART
+========================================== */
+
+.cart-count {
+    background: var(--gold);
+    color: white;
+    border-radius: 50%;
+    font-size: 10px;
+    padding: 3px 6px;
+    position: relative;
+    top: -10px;
+    left: -7px;
+}
+
+/* ==========================================
+   20. NEWSLETTER
+========================================== */
+
+.newsletter {
+    padding: 60px 8%;
+    text-align: center;
+    background: var(--cream);
+}
+
+.newsletter h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.newsletter p {
+    color: var(--gray);
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid var(--border);
+    outline: none;
+}
+
+.newsletter-form button {
+    border: none;
+}
+
+/* ==========================================
+   21. RESPONSIVE DESIGN
+========================================== */
+
+@media(max-width:1100px) {
+
+    .product-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px) {
+
+    section {
+        padding: 65px 5%;
+    }
+
+    .top-bar {
+        justify-content: center;
+        text-align: center;
+        font-size: 9px;
+    }
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        padding: 16px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-actions {
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 60px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 50px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2,1fr);
+        padding: 40px 5%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 19px;
+    }
+
+    .product-price {
+        font-size: 13px;
+    }
+
+    .category-card {
+        height: 240px;
+    }
+
+    .carat-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .display-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .display-image {
+        height: 300px;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .custom-content h2 {
+        font-size: 40px;
+    }
+
+    .section-title h2 {
+        font-size: 38px;
+    }
+
+}
+
+@media(max-width:450px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .product-image {
+        height: 155px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-actions i {
+        font-size: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+}
+
+/* ==========================================
+   22. ANIMATIONS
+========================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes shine {
+    0% {
+        background-position: -200%;
+    }
+    100% {
+        background-position: 200%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <span><i class="fa-solid fa-gem"></i> A_Khanal Jewellery - Elegance in Every Detail</span>
+    <span><i class="fa-solid fa-phone"></i> 9812451810</span>
+</div>
+
+<!-- NAVIGATION -->
+<header>
+<nav class="navbar">
+
+    <a href="#home" class="logo">
+        <span class="logo-icon">✧</span>A_Khanal
+        <small>JEWELLERY</small>
+    </a>
+
+    <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#categories">COLLECTION</a></li>
+        <li><a href="#products">PRODUCTS</a></li>
+        <li><a href="#custom">CUSTOM DESIGN</a></li>
+        <li><a href="#carat">CARAT</a></li>
+        <li><a href="#display">DISPLAY</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <i class="fa-solid fa-magnifying-glass" id="searchBtn"></i>
+
+        <a href="#products">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </a>
+
+        <i class="fa-solid fa-bars menu-toggle"></i>
+    </div>
+
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content fade-in">
+
+        <span>WELCOME TO A_KHANAL JEWELLERY</span>
+
+        <h1>Beauty That Lasts Forever</h1>
+
+        <p>
+            Discover timeless elegance with our beautiful jewellery
+            collections. From classic gold designs to custom-made
+            jewellery, every piece tells a special story.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#products" class="btn">SHOP COLLECTION</a>
+            <a href="#custom" class="btn btn-outline">CUSTOM DESIGN</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<div class="features">
+
+    <div class="feature">
+        <i class="fa-solid fa-gem"></i>
+        <h3>Elegant Designs</h3>
+        <p>Beautiful jewellery collections.</p>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-crown"></i>
+        <h3>Premium Quality</h3>
+        <p>Carefully selected jewellery.</p>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-pen-ruler"></i>
+        <h3>Custom Orders</h3>
+        <p>Designed according to your choice.</p>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h3>Customer Support</h3>
+        <p>Easy WhatsApp enquiries.</p>
+    </div>
+
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+
+    <div class="section-title">
+        <span>OUR COLLECTION</span>
+        <h2>Explore Our Jewellery</h2>
+        <p>Find the perfect jewellery for every occasion.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80" alt="Gold necklace">
+            <div class="category-overlay">
+                <h3>Necklaces</h3>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80" alt="Jewellery earrings">
+            <div class="category-overlay">
+                <h3>Earrings</h3>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Jewellery ring">
+            <div class="category-overlay">
+                <h3>Rings</h3>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=700&q=80" alt="Jewellery bracelet">
+            <div class="category-overlay">
+                <h3>Bracelets</h3>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+
+    <div class="section-title">
+        <span>HANDPICKED FOR YOU</span>
+        <h2>Our Products</h2>
+        <p>Explore our exclusive jewellery collection.</p>
+    </div>
+
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="necklace">Necklaces</button>
+        <button class="filter-btn" data-filter="ring">Rings</button>
+        <button class="filter-btn" data-filter="earring">Earrings</button>
+        <button class="filter-btn" data-filter="bracelet">Bracelets</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card" data-category="necklace">
+            <div class="product-image">
+                <span class="product-tag">POPULAR</span>
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80" alt="Elegant necklace">
+            </div>
+            <div class="product-info">
+                <h3>Elegant Necklace</h3>
+                <p>Beautiful classic design</p>
+                <div class="product-price">NPR 8,500</div>
+                <button class="btn order-btn" data-name="Elegant Necklace" data-price="8500">ORDER NOW</button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card" data-category="ring">
+            <div class="product-image">
+                <span class="product-tag">NEW</span>
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Gold ring">
+            </div>
+            <div class="product-info">
+                <h3>Classic Ring</h3>
+                <p>Minimal luxury design</p>
+                <div class="product-price">NPR 5,500</div>
+                <button class="btn order-btn" data-name="Classic Ring" data-price="5500">ORDER NOW</button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card" data-category="earring">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80" alt="Gold earrings">
+            </div>
+            <div class="product-info">
+                <h3>Golden Earrings</h3>
+                <p>Traditional and modern</p>
+                <div class="product-price">NPR 4,200</div>
+                <button class="btn order-btn" data-name="Golden Earrings" data-price="4200">ORDER NOW</button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="product-card" data-category="bracelet">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80" alt="Bracelet">
+            </div>
+            <div class="product-info">
+                <h3>Luxury Bracelet</h3>
+                <p>Elegant everyday wear</p>
+                <div class="product-price">NPR 6,000</div>
+                <button class="btn order-btn" data-name="Luxury Bracelet" data-price="6000">ORDER NOW</button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 5 -->
+        <div class="product-card" data-category="necklace">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80" alt="Gold necklace">
+            </div>
+            <div class="product-info">
+                <h3>Royal Necklace</h3>
+                <p>Special occasion collection</p>
+                <div class="product-price">NPR 12,500</div>
+                <button class="btn order-btn" data-name="Royal Necklace" data-price="12500">ORDER NOW</button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 6 -->
+        <div class="product-card" data-category="ring">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=700&q=80" alt="Diamond ring">
+            </div>
+            <div class="product-info">
+                <h3>Diamond Style Ring</h3>
+                <p>Beautiful shining finish</p>
+                <div class="product-price">NPR 7,500</div>
+                <button class="btn order-btn" data-name="Diamond Style Ring" data-price="7500">ORDER NOW</button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 7 -->
+        <div class="product-card" data-category="earring">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1635767798638-3665a1d5d6f0?auto=format&fit=crop&w=700&q=80" alt="Earrings">
+            </div>
+            <div class="product-info">
+                <h3>Modern Ear Tops</h3>
+                <p>Simple and beautiful</p>
+                <div class="product-price">NPR 3,200</div>
+                <button class="btn order-btn" data-name="Modern Ear Tops" data-price="3200">ORDER NOW</button>
+            </div>
+        </div>
+
+        <!-- PRODUCT 8 -->
+        <div class="product-card" data-category="bracelet">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80" alt="Bracelet collection">
+            </div>
+            <div class="product-info">
+                <h3>Premium Bracelet</h3>
+                <p>Stylish jewellery piece</p>
+                <div class="product-price">NPR 4,800</div>
+                <button class="btn order-btn" data-name="Premium Bracelet" data-price="4800">ORDER NOW</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CUSTOM JEWELLERY -->
+<section class="custom-section" id="custom">
+
+    <div class="custom-content">
+
+        <span>MADE JUST FOR YOU</span>
+
+        <h2>Your Imagination, Our Creation</h2>
+
+        <p>
+            Want something unique? Create your own jewellery with
+            A_Khanal Jewellery. Choose your design, preferred style,
+            material and details. We welcome custom jewellery enquiries.
+        </p>
+
+        <a href="https://wa.me/9779812451810?text=Hello%20A_Khanal%20Jewellery%2C%20I%20want%20to%20discuss%20a%20custom%20jewellery%20design." class="btn">
+            CREATE YOUR DESIGN
+        </a>
+
+    </div>
+
+</section>
+
+<!-- CARAT SECTION -->
+<section class="carat-section" id="carat">
+
+    <div class="section-title">
+        <span>KNOW YOUR GOLD</span>
+        <h2>Gold Carat Collection</h2>
+        <p>Learn about different gold purity levels.</p>
+    </div>
+
+    <div class="carat-grid">
+
+        <div class="carat-card">
+            <i class="fa-solid fa-gem"></i>
+            <h3>24K Gold</h3>
+            <p>Approximately 99.9% pure gold.</p>
+        </div>
+
+        <div class="carat-card">
+            <i class="fa-solid fa-crown"></i>
+            <h3>22K Gold</h3>
+            <p>Approximately 91.6% pure gold.</p>
+        </div>
+
+        <div class="carat-card">
+            <i class="fa-solid fa-ring"></i>
+            <h3>18K Gold</h3>
+            <p>75% pure gold.</p>
+        </div>
+
+        <div class="carat-card">
+            <i class="fa-solid fa-star"></i>
+            <h3>14K Gold</h3>
+            <p>Approximately 58.5% pure gold.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- JEWELLERY DISPLAY TABLE AND RACK -->
+<section class="display-section" id="display">
+
+    <div class="section-title">
+        <span>OUR PRESENTATION</span>
+        <h2>Jewellery Table & Rack</h2>
+        <p>Elegant arrangements for your precious collections.</p>
+    </div>
+
+    <div class="display-grid">
+
+        <div class="display-image">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=1000&q=85" alt="Jewellery display table">
+        </div>
+
+        <div class="display-content">
+            <h2>Beautifully Displayed, Carefully Selected</h2>
+
+            <p>
+                Explore our jewellery presentation collection.
+                From elegant jewellery tables to organized display racks,
+                every detail is designed to showcase beautiful pieces.
+            </p>
+
+            <ul class="display-list">
+                <li><i class="fa-solid fa-check"></i> Premium Jewellery Display</li>
+                <li><i class="fa-solid fa-check"></i> Elegant Jewellery Racks</li>
+                <li><i class="fa-solid fa-check"></i> Necklace Display Stands</li>
+                <li><i class="fa-solid fa-check"></i> Ring and Earring Organizers</li>
+                <li><i class="fa-solid fa-check"></i> Custom Display Arrangements</li>
+            </ul>
+
+            <a href="https://wa.me/9779812451810?text=Hello%2C%20I%20want%20to%20know%20about%20your%20jewellery%20display%20table%20and%20rack." class="btn">
+                ENQUIRE NOW
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="reviews">
+
+    <div class="section-title">
+        <span>OUR CUSTOMERS</span>
+        <h2>Customer Experiences</h2>
+        <p>Every customer matters to us.</p>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                Beautiful designs and lovely jewellery collections.
+                I really appreciate the attention to detail.
+            </p>
+            <h4>Customer Review</h4>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                Wonderful collection with elegant designs.
+                A lovely place to explore jewellery.
+            </p>
+            <h4>Customer Review</h4>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                I love the custom jewellery concept.
+                Beautiful and unique designs.
+            </p>
+            <h4>Customer Review</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter">
+
+    <h2>Stay Connected With Us</h2>
+
+    <p>
+        Contact A_Khanal Jewellery for new collections,
+        special designs and jewellery enquiries.
+    </p>
+
+    <a href="https://wa.me/9779812451810?text=Hello%20A_Khanal%20Jewellery%2C%20I%20want%20to%20stay%20updated." class="btn">
+        CONTACT US
+    </a>
+
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+
+    <div class="section-title">
+        <span>GET IN TOUCH</span>
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+
+            <h3>Let's Talk Jewellery</h3>
+
+            <p>
+                Have questions about our products, custom designs,
+                gold carats or pricing? Send us a message.
+            </p>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <p>
+                    <strong>Phone / WhatsApp</strong><br>
+                    9812451810
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-gem"></i>
+                <p>
+                    <strong>Brand</strong><br>
+                    A_Khanal Jewellery
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-clock"></i>
+                <p>
+                    <strong>Customer Support</strong><br>
+                    Contact us through WhatsApp.
+                </p>
+            </div>
+
+            <a href="https://wa.me/9779812451810" class="btn">
+                <i class="fa-brands fa-whatsapp"></i>
+                CHAT ON WHATSAPP
+            </a>
+
+        </div>
+
+        <div class="contact-form">
+
+            <form id="contactForm">
+
+                <input type="text" id="customerName" placeholder="Your Name" required>
+
+                <input type="tel" id="customerPhone" placeholder="Your Phone Number" required>
+
+                <input type="email" id="customerEmail" placeholder="Your Email">
+
+                <select id="customerSubject" required>
+                    <option value="">Select Your Interest</option>
+                    <option>Gold Jewellery</option>
+                    <option>Necklace</option>
+                    <option>Ring</option>
+                    <option>Earrings</option>
+                    <option>Custom Jewellery</option>
+                    <option>Jewellery Table & Rack</option>
+                    <option>Other</option>
+                </select>
+
+                <textarea id="customerMessage" placeholder="Write Your Message..." required></textarea>
+
+                <button type="submit" class="btn">
+                    SEND MESSAGE
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+            <h2>A_Khanal Jewellery</h2>
+            <p>
+                Discover the beauty of timeless jewellery.
+                Elegant designs, custom creations and
+                beautiful collections made to inspire.
+            </p>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/9779812451810" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Collection</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#custom">Custom Design</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Collections</h3>
+            <ul>
+                <li><a href="#products">Necklaces</a></li>
+                <li><a href="#products">Rings</a></li>
+                <li><a href="#products">Earrings</a></li>
+                <li><a href="#products">Bracelets</a></li>
+                <li><a href="#carat">Gold Carats</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <ul>
+                <li>Phone: 9812451810</li>
+                <li>WhatsApp Support</li>
+                <li>A_Khanal Jewellery</li>
+                <li>Nepal</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 A_Khanal Jewellery. All Rights Reserved.
+    </div>
+
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/9779812451810?text=Hello%20A_Khanal%20Jewellery%2C%20I%20am%20interested%20in%20your%20collection."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat on WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- SEARCH MODAL -->
+<div class="search-modal" id="searchModal">
+
+    <div class="search-box">
+
+        <span class="close-search" id="closeSearch">&times;</span>
+
+        <h2 style="font-family:'Cormorant Garamond';margin-bottom:20px;">
+            Search Jewellery
+        </h2>
+
+        <input type="text" id="searchInput" placeholder="Search products...">
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+     JAVASCRIPT AND JQUERY
+========================================== -->
+
+<script>
+
+/* ==========================================
+   01. MOBILE NAVIGATION
+========================================== */
+
+$(document).ready(function() {
+
+    $('.menu-toggle').click(function() {
+
+        $('.nav-links').slideToggle(300);
+
+        $(this).toggleClass('fa-bars fa-xmark');
+
+    });
+
+    $('.nav-links a').click(function() {
+
+        $('.nav-links').slideUp(300);
+
+        $('.menu-toggle').removeClass('fa-xmark');
+        $('.menu-toggle').addClass('fa-bars');
+
+    });
+
+});
+
+/* ==========================================
+   02. PRODUCT FILTER
+========================================== */
+
+$('.filter-btn').click(function() {
+
+    $('.filter-btn').removeClass('active');
+
+    $(this).addClass('active');
+
+    let filter = $(this).attr('data-filter');
+
+    if(filter === 'all') {
+
+        $('.product-card').fadeIn(300);
+
+    } else {
+
+        $('.product-card').each(function() {
+
+            let category = $(this).attr('data-category');
+
+            if(category === filter) {
+
+                $(this).fadeIn(300);
+
+            } else {
+
+                $(this).fadeOut(300);
+
+            }
+
+        });
+
+    }
+
+});
+
+/* ==========================================
+   03. WHATSAPP PRODUCT ORDER
+========================================== */
+
+let cartCount = 0;
+
+$('.order-btn').click(function() {
+
+    let productName = $(this).attr('data-name');
+
+    let productPrice = $(this).attr('data-price');
+
+    cartCount++;
+
+    $('#cartCount').text(cartCount);
+
+    let message =
+        "Hello A_Khanal Jewellery!%0A%0A" +
+        "I am interested in ordering:%0A" +
+        "Product: " + encodeURIComponent(productName) + "%0A" +
+        "Displayed Price: NPR " + productPrice + "%0A%0A" +
+        "Please confirm the availability, final price and payment details.";
+
+    let whatsappURL =
+        "https://wa.me/9779812451810?text=" + message;
+
+    window.open(whatsappURL, '_blank');
+
+});
+
+/* ==========================================
+   04. CONTACT FORM
+========================================== */
+
+$('#contactForm').submit(function(e) {
+
+    e.preventDefault();
+
+    let name = $('#customerName').val();
+
+    let phone = $('#customerPhone').val();
+
+    let email = $('#customerEmail').val();
+
+    let subject = $('#customerSubject').val();
+
+    let message = $('#customerMessage').val();
+
+    let whatsappMessage =
+        "Hello A_Khanal Jewellery!%0A%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Phone: " + encodeURIComponent(phone) + "%0A" +
+        "Email: " + encodeURIComponent(email) + "%0A" +
+        "Interest: " + encodeURIComponent(subject) + "%0A" +
+        "Message: " + encodeURIComponent(message);
+
+    let url =
+        "https://wa.me/9779812451810?text=" + whatsappMessage;
+
+    window.open(url, '_blank');
+
+});
+
+/* ==========================================
+   05. SEARCH MODAL
+========================================== */
+
+$('#searchBtn').click(function() {
+
+    $('#searchModal').css('display','flex');
+
+    $('#searchInput').focus();
+
+});
+
+$('#closeSearch').click(function() {
+
+    $('#searchModal').fadeOut(200);
+
+});
+
+$('#searchModal').click(function(e) {
+
+    if(e.target === this) {
+
+        $(this).fadeOut(200);
+
+    }
+
+});
+
+/* ==========================================
+   06. PRODUCT SEARCH
+========================================== */
+
+$('#searchInput').on('keyup',function() {
+
+    let value = $(this).val().toLowerCase();
+
+    $('.product-card').each(function() {
+
+        let productName =
+            $(this).find('h3').text().toLowerCase();
+
+        if(productName.includes(value)) {
+
+            $(this).show();
+
+        } else {
+
+            $(this).hide();
+
+        }
+
+    });
+
+    $('#searchModal').fadeOut(200);
+
+    if(value.length > 0) {
+
+        $('html, body').animate({
+
+            scrollTop: $('#products').offset().top - 80
+
+        },500);
+
+    }
+
+});
+
+/* ==========================================
+   07. BACK TO TOP
+========================================== */
+
+$(window).scroll(function() {
+
+    if($(this).scrollTop() > 400) {
+
+        $('#backToTop').fadeIn();
+
+    } else {
+
+        $('#backToTop').fadeOut();
+
+    }
+
+});
+
+$('#backToTop').click(function() {
+
+    $('html, body').animate({
+
+        scrollTop: 0
+
+    },700);
+
+});
+
+/* ==========================================
+   08. SMOOTH NAVIGATION
+========================================== */
+
+$('a[href^="#"]').not('[href="#"]').click(function(e) {
+
+    let target = $(this).attr('href');
+
+    if($(target).length) {
+
+        e.preventDefault();
+
+        $('html, body').animate({
+
+            scrollTop: $(target).offset().top - 75
+
+        },700);
+
+    }
+
+});
+
+/* ==========================================
+   09. NEWSLETTER
+========================================== */
+
+$('.newsletter-form').submit(function(e) {
+
+    e.preventDefault();
+
+    alert('Thank you for connecting with A_Khanal Jewellery!');
+
+});
+
+/* ==========================================
+   10. PAGE LOADING
+========================================== */
+
+$(window).on('load',function() {
+
+    $('body').css('opacity','1');
+
+    console.log('A_Khanal Jewellery Website Loaded Successfully');
+
+});
+
+/* ==========================================
+   11. PRODUCT CARD HOVER
+========================================== */
+
+$('.product-card').hover(
+
+    function() {
+
+        $(this).find('.product-image img').css(
+            'transform','scale(1.05)'
+        );
+
+    },
+
+    function() {
+
+        $(this).find('.product-image img').css(
+            'transform','scale(1)'
+        );
+
+    }
+
+);
+
+/* ==========================================
+   12. CURRENT YEAR
+========================================== */
+
+$('.copyright').html(
+    '© ' + new Date().getFullYear() +
+    ' A_Khanal Jewellery. All Rights Reserved.'
+);
+
+</script>
+
+</body>
+</html>
